@@ -38,7 +38,7 @@ Other MCP clients also see `get_access`, which returns the sign-up link. ChatGPT
 
 ## Price
 
-$99 a month, or $79 a month billed yearly. First month free.
+$99 a month, or $79 a month billed yearly. Free for 14 days.
 
 This repository is the Cloudflare Worker source for the Whimbrel MCP server.
 
