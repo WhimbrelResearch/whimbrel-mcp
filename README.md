@@ -2,13 +2,13 @@
 
 [![Whimbrel: Medtech Research](https://glama.ai/mcp/connectors/com.whimbrelresearch/whimbrel-research/badges/score.svg)](https://glama.ai/mcp/connectors/com.whimbrelresearch/whimbrel-research)
 
-Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app.
+Whimbrel is the medtech research tool that finds the device companies most likely to hire your firm.
 
 Whimbrel helps firms that sell to medical device companies find their next clients: contract manufacturers, test labs, sterilization providers, design and engineering firms, regulatory consultants and medtech software firms.
 
 Ask who could hire your firm, and Whimbrel ranks US device companies for what you sell. Each one comes with why it fits, what just happened there, a source link for every fact, and Contacts at the company.
 
-Add Whimbrel in ChatGPT, Claude or another AI app, or use the web app at [https://app.whimbrelresearch.com](https://app.whimbrelresearch.com).
+Use Whimbrel in ChatGPT, Claude or any AI you already use. The web app is at [https://app.whimbrelresearch.com](https://app.whimbrelresearch.com).
 
 ## Connect
 
@@ -38,7 +38,7 @@ Other MCP clients also see `get_access`, which returns the sign-up link. ChatGPT
 
 ## Price
 
-$99 a month, or $79 a month billed yearly. Free for 14 days.
+$99 a month, or $79 a month billed yearly. Try Whimbrel free for 14 days. No card required.
 
 This repository is the Cloudflare Worker source for the Whimbrel MCP server.
 
